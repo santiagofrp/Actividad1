@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <clipPath id="hairClip">
+      <rect x="70" y="35" width="160" height="82"/>
+    </clipPath>
+    <clipPath id="beardClip">
+      <rect x="85" y="158" width="130" height="65" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- fondo circular -->
+  <circle cx="150" cy="150" r="150" fill="#e8f5e9"/>
+  <circle cx="150" cy="150" r="140" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+
+  <!-- cuello -->
+  <rect x="130" y="192" width="40" height="34" fill="#dda06f"/>
+
+  <!-- camisa -->
+  <path d="M 68 300 C 68 236 108 212 150 212 C 192 212 232 236 232 300 Z" fill="#1f2937"/>
+  <path d="M 128 216 L 150 240 L 172 216 L 160 210 L 150 222 L 140 210 Z" fill="#ffffff"/>
+  <path d="M 150 240 L 150 264 L 139 250 Z" fill="#2e7d32"/>
+  <path d="M 150 240 L 150 264 L 161 250 Z" fill="#25692a"/>
+
+  <!-- orejas -->
+  <ellipse cx="97" cy="152" rx="10" ry="14" fill="#dda06f"/>
+  <ellipse cx="203" cy="152" rx="10" ry="14" fill="#dda06f"/>
+
+  <!-- cara -->
+  <ellipse cx="150" cy="148" rx="58" ry="66" fill="#dda06f"/>
+
+  <!-- barba corta (boxed beard), recortada solo a la zona de mandibula/menton -->
+  <ellipse cx="150" cy="178" rx="60" ry="58" fill="#2b2016" clip-path="url(#beardClip)"/>
+
+  <!-- patillas cortas -->
+  <rect x="90" y="120" width="10" height="34" rx="4" fill="#2b2016"/>
+  <rect x="200" y="120" width="10" height="34" rx="4" fill="#2b2016"/>
+
+  <!-- bigote -->
+  <ellipse cx="150" cy="168" rx="24" ry="7" fill="#2b2016"/>
+
+  <!-- boca (visible debajo del bigote, dentro de la barba recortada) -->
+  <path d="M 136 180 Q 150 188 164 180" stroke="#3d2c1e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- pelo corto (gorro liso, recortado a la parte superior de la cabeza) -->
+  <ellipse cx="150" cy="108" rx="68" ry="64" fill="#2b2016" clip-path="url(#hairClip)"/>
+
+  <!-- cejas -->
+  <path d="M 114 126 Q 126 118 138 124" stroke="#2b2016" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 162 124 Q 174 118 186 126" stroke="#2b2016" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- ojos -->
+  <ellipse cx="127" cy="139" rx="6" ry="7" fill="#2b2016"/>
+  <ellipse cx="173" cy="139" rx="6" ry="7" fill="#2b2016"/>
+  <circle cx="129" cy="136" r="1.5" fill="#ffffff"/>
+  <circle cx="175" cy="136" r="1.5" fill="#ffffff"/>
+
+  <!-- nariz -->
+  <path d="M 148 140 C 146 149 144 154 150 157 C 156 154 154 149 152 140" fill="#c98f5e"/>
+</svg>

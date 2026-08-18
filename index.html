@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiago Ramírez Peña | Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#inicio" class="logo">Santiago Ramírez</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <img src="avatar.svg" alt="Avatar de Santiago Ramírez Peña" class="avatar" />
+      <h1>Santiago Federico Ramírez Peña</h1>
+      <p class="subtitle">Contador Público &middot; Estudiante de Análisis y Desarrollo de Software (SENA)</p>
+      <div class="hero-buttons">
+        <a href="#contacto" class="btn btn-primary">Contáctame</a>
+        <a href="#habilidades" class="btn btn-secondary">Ver habilidades</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section class="about" id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>
+      Soy Contador Público de profesión y actualmente trabajo en una firma contable encargada de
+      llevar la contabilidad de empresas de Estados Unidos, gestionando estados financieros,
+      conciliaciones y reportes con altos estándares de precisión.
+    </p>
+    <p>
+      Al mismo tiempo, estoy estudiando la Tecnología en Análisis y Desarrollo de Software en el
+      SENA, buscando unir mi experiencia contable con herramientas de programación y bases de
+      datos para automatizar procesos, analizar información financiera y construir soluciones de
+      software más eficientes.
+    </p>
+  </section>
+
+  <!-- ===== HABILIDADES (renderizadas por JS) ===== -->
+  <section class="skills" id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills-grid"></div>
+  </section>
+
+  <!-- ===== EXPERIENCIA Y FORMACIÓN ===== -->
+  <section class="experience" id="experiencia">
+    <h2>Experiencia y Formación</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <span class="timeline-dot"></span>
+        <div class="timeline-content">
+          <h3>Contador Público</h3>
+          <span class="timeline-date">Firma contable &middot; Contabilidad para empresas de EE. UU.</span>
+          <p>
+            Encargado de la contabilidad de clientes estadounidenses: registro contable,
+            conciliaciones bancarias, estados financieros y apoyo en procesos tributarios.
+          </p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-dot"></span>
+        <div class="timeline-content">
+          <h3>Tecnología en Análisis y Desarrollo de Software</h3>
+          <span class="timeline-date">SENA &middot; En curso</span>
+          <p>
+            Formación en programación, bases de datos y desarrollo web (HTML, CSS, JavaScript),
+            aplicando buenas prácticas de desarrollo de software.
+          </p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <span class="timeline-dot"></span>
+        <div class="timeline-content">
+          <h3>Contaduría Pública</h3>
+          <span class="timeline-date">Formación profesional</span>
+          <p>
+            Base profesional en contabilidad financiera, tributaria y de costos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Quieres contactarme? Escríbeme por cualquiera de estos medios:</p>
+    <ul class="contact-list">
+      <li>📧 santiagofrp@gmail.com</li>
+      <li>💼 linkedin.com/in/santiago-ramirez</li>
+      <li>📍 Armenia, Quindío, Colombia</li>
+    </ul>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Santiago Federico Ramírez Peña. Todos los derechos reservados.</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Volver arriba">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
